@@ -1,0 +1,9 @@
+compile wall ms 649.364
+fastsites84 ms CPU [18.226 16.201 18.886 19.233 21.647 21.876 20.899] median 19.233
+sites84 ms CPU [348.679 373.663 475.875 289.118 269.505 289.937 247.31 ] median 289.937
+m=1 p=(1+1j) maximum_enclosure=2.003527e-33
+m=8 p=(0.01+0.01j) maximum_enclosure=7.494765e-34
+m=24 p=(1.875+0.125j) maximum_enclosure=2.811656e-32
+m=137 p=(1.0487591+0.7167706j) maximum_enclosure=1.075049e-32
+m=256 p=(0.01+1.99j) maximum_enclosure=6.225492e-33
+mixed and out-of-range fast menus delegated to Arb reference

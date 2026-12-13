@@ -1,0 +1,7 @@
+N=4 h_first=1/4 30 rational kernel checks passed
+N=4 h_first=1/6 30 rational kernel checks passed
+N=12 h_first=1/4 30 rational kernel checks passed
+N=24 h_first=1/6 30 rational kernel checks passed
+N=4 h_first=1/128 cross defect^2 ~ 0.15651662 < 4/25; error coefficient^2 ~ 74.555062 < 81
+N=4 h_first=1/192 cross defect^2 ~ 0.15651662 < 4/25; error coefficient^2 ~ 69.374722 < 81
+All comparisons rational and exact. Rank >=6 at relative error 1/15.

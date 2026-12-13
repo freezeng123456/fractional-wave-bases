@@ -1,0 +1,22 @@
+plain 456 peak 69.1 compile 3675.06
+six 456 peak 81.4 compile 5626.22
+auto 456 peak 78.1 compile 3023.26
+grid 0 plain K 185 MB 1.2904052734375 plan [('plain', True, 370, 0.1671, 0, None), ('plain', True, 370, 0.1618, 0, None)] cpu [2.9, 1.18, 0.0, 25.1, 0.0]
+grid 0 six K 185 MB 1.3585472106933594 plan [('six', True, 370, 0.2995, 8.74, 7), ('six', True, 370, 0.1796, 2.504, 0)] cpu [2.5, 0.82, 0.57, 9.18, 1.56]
+grid 0 auto K 185 MB 1.3585205078125 plan [('free', True, 370, 0.228, 4.556, 0), ('free', True, 370, 0.1796, 2.504, 0)] cpu [2.2, 0.82, 0.49, 9.45, 1.33]
+0 cpu [('plain', 207.514, 29.063), ('six', 92.942, 14.495), ('auto', 75.179, 14.813)] {'six_plain': [[1, None], [[1, None], [1, None], [1, None]]], 'auto_plain': [[1, None], [[1, None], [1, None], [1, None]]], 'auto_six': [[1, 55], [[26, None], [1, None], [1, 22]]]}
+0 wall [('plain', 256.653, 36.991), ('six', 92.938, 14.669), ('auto', 75.338, 14.86)] {'six_plain': [[1, None], [[1, None], [1, 10], [1, None]]], 'auto_plain': [[1, None], [[1, None], [1, None], [1, None]]], 'auto_six': [[1, 92], [[26, None], [1, None], [1, 26]]]}
+0 cold [('plain', 3767.057, 36.991), ('six', 5691.528, 14.669), ('auto', 3092.178, 14.86)] {'six_plain': [[87, None], [[1, None], None, [25, None]]], 'auto_plain': [[1, None], [[1, None], [76, None], [1, None]]], 'auto_six': [[1, 13607], [[1, None], [1, None], [1, 1338]]]}
+grid 1 plain K 185 MB 1.2904052734375 plan [('plain', True, 370, 0.1512, 0, None), ('plain', True, 370, 0.1507, 0, None)] cpu [2.84, 1.27, 0.0, 28.17, 0.0]
+grid 1 six K 185 MB 1.3585205078125 plan [('six', True, 370, 0.1526, 2.242, 0), ('six', True, 370, 0.1514, 1.872, 0)] cpu [3.1, 0.9, 0.67, 11.09, 1.36]
+grid 1 auto K 185 MB 1.3585205078125 plan [('free', True, 370, 0.1526, 2.242, 0), ('free', True, 370, 0.1514, 1.872, 0)] cpu [2.18, 0.81, 0.44, 9.86, 1.14]
+1 cpu [('plain', 89.791, 33.391), ('six', 99.118, 17.156), ('auto', 79.349, 14.443)] {'six_plain': [[1, None], [[1, None], [23, None], [1, None]]], 'auto_plain': [[1, None], [[1, None], [2, None], [1, None]]], 'auto_six': [[1, None], [None, [1, None], [1, None]]]}
+1 wall [('plain', 92.892, 39.978), ('six', 99.483, 20.021), ('auto', 79.589, 14.458)] {'six_plain': [[1, None], [[1, None], None, [1, None]]], 'auto_plain': [[1, None], [[1, None], [2, None], [1, None]]], 'auto_six': [[1, None], [None, [1, None], [1, None]]]}
+1 cold [('plain', 3767.948, 39.978), ('six', 5706.307, 20.021), ('auto', 3099.317, 14.458)] {'six_plain': [[98, None], [[1, None], None, [29, None]]], 'auto_plain': [[1, None], [[1, None], [199, None], [1, None]]], 'auto_six': [[1, None], [[1, 1266], [1, None], [1, None]]]}
+grid 2 plain K 185 MB 1.2904052734375 plan [('plain', True, 370, 0.1694, 0, None), ('plain', True, 370, 0.1632, 0, None)] cpu [2.41, 1.33, 0.0, 20.73, 0.0]
+grid 2 six K 185 MB 1.3599853515625 plan [('six', True, 370, 0.1934, 2.24, 192), ('six', True, 370, 0.1734, 1.767, 192)] cpu [2.1, 1.02, 0.65, 12.71, 1.4]
+grid 2 auto K 185 MB 1.3585205078125 plan [('free', True, 370, 0.4575, 15.911, 0), ('free', True, 370, 0.3765, 17.176, 0)] cpu [2.09, 0.75, 0.44, 7.75, 1.14]
+2 cpu [('plain', 98.128, 25.69), ('six', 91.539, 17.779), ('auto', 71.836, 12.31)] {'six_plain': [[1, None], [[1, None], None, [1, None]]], 'auto_plain': [[1, None], [[1, None], [1, None], [1, None]]], 'auto_six': [[1, None], [[2, None], [1, None], [1, None]]]}
+2 wall [('plain', 98.728, 25.821), ('six', 91.911, 18.073), ('auto', 72.19, 12.306)] {'six_plain': [[1, None], [[1, None], None, [1, None]]], 'auto_plain': [[1, None], [[1, None], [1, None], [1, None]]], 'auto_six': [[1, None], [[2, None], [1, None], [1, None]]]}
+2 cold [('plain', 3838.52, 25.821), ('six', 5694.498, 18.073), ('auto', 3089.108, 12.306)] {'six_plain': [[240, None], [[1, None], None, [49, None]]], 'auto_plain': [[1, None], [[1, None], [175, None], [1, None]]], 'auto_six': [[1, None], [[1, None], [1, None], [1, None]]]}
+audit {'direct': 18, 'distinct': 17280, 'checks': 248832, 'maxratio': 3.748816411239722e-06, 'upper': {'plain': 3.2554612098113858e-15, 'six': 8.538343502521963e-13, 'auto': 8.54578496712444e-13}}

@@ -1,0 +1,4 @@
+pairs=1 split_error<=2.0035e-33 orth_defect<=7.7624e-83 cardinal_ratio=0.5542
+pairs=4 split_error<=1.5808e-31 orth_defect<=9.4432e-78 cardinal_ratio=0.51963
+pairs=9 split_error<=1.5404e-33 orth_defect<=2.7359e-77 cardinal_ratio=0.47682
+pairs=8 split_error<=6.1378e-34 orth_defect<=6.6756e-78 cardinal_ratio=0.6563

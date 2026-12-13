@@ -1,0 +1,11 @@
+controls81.py dbc378c601c2ebf222c80fe2c61d9227ff8f7cd0d04bf7f22e2905511651a091
+16 cached accepted prefixes 36 refused prefixes 0 max_exact 1.9494662285382368e-15
+16 stream accepted prefixes 36 refused prefixes 0 max_exact 1.9494662285382368e-15
+16 post accepted prefixes 36 refused prefixes 0 max_exact 2.6633823771144855e-15
+16 pd2 accepted prefixes 36 refused prefixes 0 max_exact 1.4611464608254698e-11
+16 pd3 accepted prefixes 36 refused prefixes 0 max_exact 1.859059032900103e-12
+134217727 cached accepted prefixes 36 refused prefixes 0 max_exact 1.5583200095241771e-12
+134217727 stream accepted prefixes 36 refused prefixes 0 max_exact 1.5583200095241771e-12
+134217727 post accepted prefixes 36 refused prefixes 0 max_exact 3.1860132656017875e-12
+134217727 pd2 accepted prefixes 36 refused prefixes 0 max_exact 7.641034371824979e-09
+134217727 pd3 accepted prefixes 36 refused prefixes 0 max_exact 1.448226852932717e-09

@@ -1,0 +1,19 @@
+order 0.683593750000000000000000000000000000000000000000000000000
+lambda 17 actual witness [2.71069966e-12 +/- 4.77e-21] all-prefix upper [2.73424798e-12 +/- 3.15e-21]
+lambda 65536 actual witness [2.03926246e-12 +/- 1.84e-21] all-prefix upper [2.19942352e-12 +/- 4.42e-21]
+lambda 16777216 actual witness [6.09859446e-13 +/- 4.39e-22] all-prefix upper [8.23807152e-13 +/- 3.99e-22]
+lambda 268435456 actual witness [7.56645170e-13 +/- 3.34e-22] all-prefix upper [1.07148381e-12 +/- 1.53e-21]
+order 1.00000000000000000000000000000000000000000000000000000000
+lambda 17 actual witness [2.00150119e-12 +/- 2.39e-21] all-prefix upper [2.03123119e-12 +/- 4.04e-21]
+lambda 65536 actual witness [1.18315644e-12 +/- 6.52e-22] all-prefix upper [1.63093107e-12 +/- 2.77e-21]
+lambda 16777216 actual witness [5.73535363e-13 +/- 2.02e-22] all-prefix upper [6.41511770e-13 +/- 3.79e-22]
+lambda 268435456 actual witness [1.28467253e-12 +/- 1.87e-21] all-prefix upper [1.33614338e-12 +/- 4.70e-21]
+order 2.32830643653869628906250000000000000000000000000000000000e-10
+lambda 17 actual witness [5.08278e-25 +/- 2.02e-31] all-prefix upper [6.2408599e-25 +/- 5.13e-33]
+lambda 65536 actual witness [1.02e-28 +/- 3.25e-31] all-prefix upper [1.251e-28 +/- 2.75e-32]
+Traceback (most recent call last):
+  File "work/cycle82/review/modal.py", line 112, in <module>
+    check(h,z,arb(z)**alpha,P,D,H)
+  File "work/cycle82/review/modal.py", line 95, in check
+    assert ratio<fro<arb('7.34e-8')
+AssertionError

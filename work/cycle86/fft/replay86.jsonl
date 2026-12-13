@@ -1,0 +1,11 @@
+{"file": "fft85.c", "sha256": "18add0867ad3e52be049d5a45cc54de9f2dda6aca7fc1160776835ab6959b7f4"}
+{"file": "fft85.py", "sha256": "e6f0e3b49673a0b56a0d391e28a5c56d4ef354997fdae2c7b28159c1480a18c7"}
+{"file": "fft86.c", "sha256": "6292eb1558b0e341f3a3b85f8aedd616965b48afa2a7b6932c080f0eec8b18bd"}
+{"file": "fft86.py", "sha256": "6ac37946e6c708588d5efc4f7b88e0967f77fd35bd4ed01e18e013d78aafe7a9"}
+{"N": 128, "matching_projections": 10}
+{"N": 256, "matching_projections": 10}
+{"N": 512, "matching_projections": 10}
+{"N": 1024, "matching_projections": 10}
+{"N": 2048, "matching_projections": 10}
+{"N": 4096, "matching_projections": 10}
+{"refusals": 12}

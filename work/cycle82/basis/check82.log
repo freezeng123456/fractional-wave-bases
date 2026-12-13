@@ -1,0 +1,8 @@
+b=536870912 refine=0 M=197 max_error=1.414901e-08 max_radius=1.766610e-07 max_ratio=0.88859063 first_sum=1.766610e-07 inject_sum=1.766610e-07 roundC_sum=7.427823e-18 roundU_sum=7.771223e-20 cast_max=5.861313e-17
+b=536870912 refine=1 M=197 max_error=3.100246e-17 max_radius=7.270221e-17 max_ratio=0.966721221 first_sum=1.881693e-07 inject_sum=3.615039e-17 roundC_sum=7.427823e-18 roundU_sum=7.771223e-20 cast_max=3.114500e-17
+b=536870912 refine=1 M=8 max_error=2.695417e-17 max_radius=2.811674e-17 max_ratio=0.999999969 first_sum=6.658306e-10 inject_sum=8.689184e-19 roundC_sum=4.343694e-19 roundU_sum=3.972422e-22 cast_max=2.695417e-17
+b=268435456 refine=0 M=197 max_error=1.518636e-08 max_radius=1.877581e-07 max_ratio=0.748443546 first_sum=1.877581e-07 inject_sum=1.877581e-07 roundC_sum=3.715300e-18 roundU_sum=5.495233e-20 cast_max=6.476272e-17
+b=268435456 refine=1 M=197 max_error=2.595260e-17 max_radius=5.169918e-17 max_ratio=0.969768521 first_sum=1.846147e-07 inject_sum=2.390998e-17 roundC_sum=3.715300e-18 roundU_sum=5.495233e-20 cast_max=2.621786e-17
+b=268435456 refine=1 M=8 max_error=2.526375e-17 max_radius=2.526375e-17 max_ratio=0.99999997 first_sum=1.329572e-09 inject_sum=8.689267e-19 roundC_sum=4.343694e-19 roundU_sum=3.972422e-22 cast_max=2.526375e-17
+q=1 M=197 numeric_orthogonality_defect=1.815465e-12
+q=64 M=197 numeric_orthogonality_defect=1.784796e-12

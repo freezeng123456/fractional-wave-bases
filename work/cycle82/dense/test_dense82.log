@@ -1,0 +1,7 @@
+n 12 prefixes 672 rho 1.1982280835187123e-48 delta 3.351873722424181e-53
+n 9 prefixes 288 rho 3.944671161610281e-38 delta 2.181820863053498e-45
+n 9 prefixes 96 rho 2.8897115720079946e-44 delta 2.7488995524924316e-44
+n 2 prefixes 96 rho 0.0 delta 3.3343032139721536e-32
+terminal cancellation 2.945869965617195e-57
+contract refusals, corrupted proposals, duplicate CSR and edge cases passed
+all passed 1152

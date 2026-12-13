@@ -1,0 +1,5 @@
+exact rational prefixes 54
+chart False decimal prefixes 15360 max error/(eps*S) 119.276032 max error/bound 0.170953205
+chart True decimal prefixes 15360 max error/(eps*S) 120.364067 max error/bound 0.29552639
+scalar/SIMD agree, odd tails agree, 768 distinct steps recognized, C84 uniform bitwise match
+rejected invalid inputs 24

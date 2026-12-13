@@ -1,0 +1,47 @@
+order 1 direct state identity errors 8.52e-13 1.36e-12
+order 2 direct state identity errors 1.52e-12 1.31e-12
+order 3 direct state identity errors 2.17e-12 1.49e-12
+imaginary pair direct state identity error 9.07e-13
+constructed real collision [1.1978022  1.43902439 0.8854356 ] alpha 0.000984358 log derivative -3.55e-15
+imaginary pair on collision steps cap 2.9977e-08
+CFL load solver max_relative_prefix exact_check_decimal_display acceptance
+  178 normal stationary3  2.611e-08 5.675e-08 True
+  178 normal causal3      9.487e-10 1.271e-08 True
+  178 normal causal2      1.491e-08 1.848e-07 True
+  178 normal pair         1.49e-08 1.848e-07 True
+  178 normal ref64        0 6.474e-12 True
+  178 tiny   stationary3  1290 refusal False
+  178 tiny   causal3      9.383e-10 4.087e-09 True
+  178 tiny   causal2      1.494e-08 5.224e-08 True
+  178 tiny   pair         1.492e-08 5.116e-08 True
+  178 tiny   ref64        0 6.238e-12 True
+  178 last   stationary3  inf refusal False
+  178 last   causal3      9.326e-10 2.873e-09 True
+  178 last   causal2      1.49e-08 4.204e-08 True
+  178 last   pair         1.49e-08 4.204e-08 True
+  178 last   ref64        0 9.776e-14 True
+  178 alt    stationary3  8.149e-10 8.059e-09 True
+  178 alt    causal3      9.344e-10 6.075e-08 True
+  178 alt    causal2      1.492e-08 8.885e-07 True
+  178 alt    pair         1.491e-08 8.885e-07 True
+  178 alt    ref64        0 2.775e-12 True
+ 2851 normal stationary3  2.608e-08 5.688e-08 True
+ 2851 normal causal3      2.766e-08 1.587e-07 True
+ 2851 normal causal2      4.745e-08 4.296e-07 True
+ 2851 normal pair         2.601e-08 2.353e-07 True
+ 2851 normal ref64        0 1.394e-09 True
+ 2851 tiny   stationary3  1290 refusal False
+ 2851 tiny   causal3      4.151e-08 2.392e-07 True
+ 2851 tiny   causal2      7.008e-08 6.125e-07 True
+ 2851 tiny   pair         3.458e-08 1.883e-07 True
+ 2851 tiny   ref64        0 1.616e-09 True
+ 2851 last   stationary3  inf refusal False
+ 2851 last   causal3      9.187e-10 2.757e-09 True
+ 2851 last   causal2      1.49e-08 4.231e-08 True
+ 2851 last   pair         1.49e-08 4.233e-08 True
+ 2851 last   ref64        0 1.882e-11 True
+ 2851 alt    stationary3  1.403e-08 5.058e-08 True
+ 2851 alt    causal3      3.388e-08 2.178e-07 True
+ 2851 alt    causal2      6.47e-08 1.162e-06 False
+ 2851 alt    pair         3.461e-08 9.474e-07 True
+ 2851 alt    ref64        0 8.437e-10 True

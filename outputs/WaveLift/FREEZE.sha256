@@ -1,0 +1,15 @@
+138d09686bc53607df91ce9d1c0b5065e2cf2462c88205c38f0c70692c8ce403  PROTOCOL.md
+548ce330cafb09eff7cface8f598b6ca63ee695c41f320c008e721c9db6c3b0e  solve89.py
+c112d54ecc4555a3e674ca090dac33793cf9f2a9af6e55d3f89453e9533879d2  bench89.py
+d27b502bba202ad99b2634c7064046201db9f58d37f7f53d3bf1a832b2bc115f  audit89.py
+3c04de85d7ddbcc56c0d4da915970319ab08f207ac4407f68d3e607633849840  ../WaveReset/FREEZE.sha256
+49303e2d0d048865b9fbf6ac272295fe79bb9ab110931ae45968217081aa3bab  ../WaveBlock/chart81.py
+c9ed2c9cf51dd18d634a897e1f07589ea10afe999a276d56991d0670db27a28e  ../WaveShift/pd80.py
+0e573a2f8bf7238c3c800134573a5f8881bfa42fc44c421b3daab8d37b08c831  ../../work/cycle79/march/march79.py
+cdaed9d6db3ff3053e587c574f5fe731f2065167717f47f57eb653ebd0b5808e  ../../work/cycle81/direct/direct81.py
+33b124b52555d68e1cb100546dc8914fd554fe5609d8518a5ab19e2111417866  ../../work/cycle81/direct/direct81.c
+e47f351fd19e24deeaf8f18ea23fafc205465c6368bcd52533c2ef3ceec9ccc6  ../../work/cycle81/direct/sharper81.c
+8da96ef6d10bfef7659d2606a65ce2c37abef69795d878e4676c1bd3b0c07b47  ../../work/cycle89/scan/scan89.py
+248cb922c7957e54d7533c1e52c5b8a1b4c93a34d3ba33a92bb5d03b4b52190a  ../../work/cycle89/scan/scan89.c
+9cb2f9ec0493e50f74ebd58e3fe8ccbdfd5417bffad99ec68a4473fe3a86fab7  ../../work/cycle89/pd/control89.py
+e2cead20fc5d9c6ca16ddb63fb1e0bfb3dc2581fe2497d15cea7f7e4a6463b8a  ../../work/cycle89/pd/ldl89.c

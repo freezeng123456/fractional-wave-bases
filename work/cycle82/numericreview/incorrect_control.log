@@ -1,0 +1,13 @@
+sites82.py e68542536a37422fc5a94533e237e3342b3389d7ed994b0386072a5dc3d7ad60
+transfer82.py d1f00db3f39fda30ff2407b333f07dc512df8d552df232c3105f04a9f277ac46
+wave82.py 1d54e8be14a1d5687ba1bb8756f46705bc22b3a3adaea2e7b32d7d7a439152ad
+contour82.c dacd3e1024d35073710475f13d5017886598bde3b016158088a8925caedc2f43
+contour82.py 5e862474caaa2ff187e66b75f5b3c2cf7861c68dd8886a6550eeb0d3971621c2
+inverse and transform 12 cols, max actual / bound 0.647979717503973
+K=513 quantized products exact 132
+Traceback (most recent call last):
+  File "work/cycle82/numericreview/check.py", line 156, in <module>
+    check_gain()
+  File "work/cycle82/numericreview/check.py", line 87, in check_gain
+    assert pivot>0
+AssertionError

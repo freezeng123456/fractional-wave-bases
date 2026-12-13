@@ -1,0 +1,6 @@
+uniform          5x5 A=2.2315e-16 edge/A=0.4975 physical/bound=0.2745 subnormals=0 vanished=0
+contrast         5x5 A=3.2776e-14 edge/A=0.0104 physical/bound=0.001108 subnormals=0 vanished=0
+oscillatory      6x6 A=3.5025e-14 edge/A=0.01077 physical/bound=0.001077 subnormals=0 vanished=0
+subnormal        1x12 A=1.5554e-15 edge/A=0.07138 physical/bound=0.07138 subnormals=1 vanished=4
+zero             3x2 A=1.4691e-14 edge/A=0 physical/bound=0 subnormals=0 vanished=0
+worst envelope 2.7744374859548963e-12

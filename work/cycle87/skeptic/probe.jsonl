@@ -1,0 +1,4 @@
+{"codec87.py": "ee58cbf08a5b3290f8201d29974610bff80ce91da69a65a6c24cbdfb40cb3b91", "codec87.c": "1548b762cb4416bfc4908d868d0bd30e80d5a70d44a7ddd6137290b19c912a33", "CODEC.md": "13df0d010fbfb544e19beb84fc8507a218f2ce3fd0378745dae1140f12cb9f84", "placement87.py": "109a90189353b2be30641b228acf1c566cb258c750dbe5b047c0128fa0127b47", "wave87.py": "e3346b86aeb44649dbe8de14f0542816a9711fa86ebc3362c689ce34a8e9e2e1"}
+{"h": [6.103515625e-05, 0.015625], "a": 1.0, "b": 1.0, "D": 2.0, "reset": [false, false], "D1": "1169037463553/1099780067329", "first_row_gain_squared": "72623851671920641/4789546488176641", "gain": 3.893968578151327, "G": 4.028085790035831}
+{"y": [7.27222692552335e+61], "eligible_input": true, "decoder_refusal": "requires finite data of magnitude <= 2^200"}
+{"H": 1528.8490208444748, "rel": 3.700244504069815e-13, "exact_zero_prefix": true}

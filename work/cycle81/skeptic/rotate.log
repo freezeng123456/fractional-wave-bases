@@ -1,0 +1,10 @@
+name N M width prefixes bound exact_worst ratio
+constant-rot 8 8 16 48 4.27953e-10 3.12889e-12 0.00731129
+charges {'bound': 4.2795269653381414e-10, 'projection': 0.0, 'setup': 6.528368527923337e-11, 'cell': 6.074377557986127e-15, 'assembly': 3.626628940817574e-10, 'path': 19, 'width': 16}
+constant-rot 128 128 256 128 9.6288e-08 1.8751e-11 0.000194738
+charges {'bound': 9.628804236196758e-08, 'projection': 0.0, 'setup': 1.3178139781751117e-08, 'cell': 1.1199847952862808e-13, 'assembly': 8.310978095293366e-08, 'path': 259, 'width': 256}
+constant-rot 256 256 512 256 3.61227e-07 1.27623e-11 3.53305e-05
+charges {'bound': 3.612267160989096e-07, 'projection': 0.0, 'setup': 2.706999652092524e-08, 'cell': 2.2601972295564066e-13, 'assembly': 3.3415645743559334e-07, 'path': 515, 'width': 512}
+alternating-rot 128 128 128 128 7.20494e-07 1.62589e-12 2.25663e-06
+contrast-chunk-rot 96 96 64 96 5.81198e-07 3.11873e-12 5.36603e-06
+contrast-cap-rot 256 256 23 0 1.1007e-06 0 0

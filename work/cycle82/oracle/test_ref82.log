@@ -1,0 +1,7 @@
+6 spatial points 896 dense physical prefix checks
+6 spatial points 896 dense physical prefix checks
+12 spatial points 256 dense physical prefix checks
+exact terminal cancellation max upper 2.945869965617195e-57
+strict zero prefixes, dependence, subnormals, overflow, cache and invalid inputs passed
+1025 long rotation prefixes, max upper 6.470111089132197e-17
+3073 independently checked prefix brackets

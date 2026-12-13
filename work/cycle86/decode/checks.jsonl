@@ -1,0 +1,22 @@
+{"n": 13, "N": 11, "sigma": 1.0, "arithmetic": "Fraction", "tested": 143, "rel": 4.9960036108132044e-15, "max_ratio": 0.017099770227831896}
+{"n": 13, "N": 11, "sigma": 3.7, "arithmetic": "Fraction", "tested": 143, "rel": 4.21284628803708e-15, "max_ratio": 0.01779139044531527}
+{"n": 13, "N": 11, "sigma": 63.99999999999999, "arithmetic": "Fraction", "tested": 143, "rel": 1.4988010832439613e-15, "max_ratio": 0.09757273004726418}
+{"n": 13, "N": 11, "sigma": 64.0, "arithmetic": "Fraction", "tested": 143, "rel": 1.4988010832439613e-15, "max_ratio": 0.011167086836213468}
+{"n": 13, "N": 11, "sigma": 65.0, "arithmetic": "Fraction", "tested": 143, "rel": 1.5014031684579265e-15, "max_ratio": 0.07689062215638914}
+{"n": 13, "N": 11, "sigma": 16384.0, "arithmetic": "Fraction", "tested": 143, "rel": 4.9960036108132044e-15, "max_ratio": 0.016801885566259264}
+{"n": 13, "N": 1536, "sigma": 1.0, "arithmetic": "Decimal", "tested": 19968, "rel": 1.199040866595169e-14, "max_ratio": 0.10988222312058538}
+{"n": 13, "N": 1536, "sigma": 3.7, "arithmetic": "Decimal", "tested": 19968, "rel": 4.21284628803708e-15, "max_ratio": 0.09071660351717471}
+{"n": 13, "N": 1536, "sigma": 16.0, "arithmetic": "Decimal", "tested": 19968, "rel": 1.9984014443252818e-15, "max_ratio": 0.04846714335596067}
+{"n": 13, "N": 1536, "sigma": 32.0, "arithmetic": "Decimal", "tested": 19968, "rel": 1.6653345369377348e-15, "max_ratio": 0.07392215522968917}
+{"n": 13, "N": 1536, "sigma": 63.99999999999999, "arithmetic": "Decimal", "tested": 19968, "rel": 1.4988010832439613e-15, "max_ratio": 0.0930746049988114}
+{"n": 13, "N": 1536, "sigma": 64.0, "arithmetic": "Decimal", "tested": 19968, "rel": 1.4988010832439613e-15, "max_ratio": 0.025471304472918177}
+{"n": 13, "N": 1536, "sigma": 64.00000000000001, "arithmetic": "Decimal", "tested": 19968, "rel": 1.4988010832439613e-15, "max_ratio": 0.061323078394086177}
+{"n": 13, "N": 1536, "sigma": 128.0, "arithmetic": "Decimal", "tested": 19968, "rel": 1.6653345369377348e-15, "max_ratio": 0.07408041548963647}
+{"n": 13, "N": 1536, "sigma": 2048.0, "arithmetic": "Decimal", "tested": 19968, "rel": 6.661338147750939e-15, "max_ratio": 0.17133930172779266}
+{"n": 13, "N": 1536, "sigma": 11283.123, "arithmetic": "Decimal", "tested": 19968, "rel": 3.0691915155200976e-14, "max_ratio": 0.02766781786638151}
+{"n": 13, "N": 1536, "sigma": 16384.0, "arithmetic": "Decimal", "tested": 19968, "rel": 4.39648317751562e-14, "max_ratio": 0.09763332652273242}
+{"n": 13, "N": 1535, "sigma": 4.0, "arithmetic": "Decimal", "tested": 19955, "rel": 3.9968028886505635e-15, "max_ratio": 0.17879301179571883}
+{"n": 13, "N": 1535, "sigma": 64.0, "arithmetic": "Decimal", "tested": 19955, "rel": 1.4988010832439613e-15, "max_ratio": 0.02553266090259527}
+{"n": 13, "N": 1535, "sigma": 1024.0, "arithmetic": "Decimal", "tested": 19955, "rel": 3.9968028886505635e-15, "max_ratio": 0.17880603281451835}
+{"n": 13, "N": 1535, "sigma": 16384.0, "arithmetic": "Decimal", "tested": 19955, "rel": 4.39648317751562e-14, "max_ratio": 0.09762724242981838}
+{"tested": 300326, "max_ratio": 0.17880603281451835, "refused": 26, "max_shape_finite": true}

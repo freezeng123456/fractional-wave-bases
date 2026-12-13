@@ -1,0 +1,9 @@
+source dacd3e1024d35073710475f13d5017886598bde3b016158088a8925caedc2f43
+demo low tail product excess 0.0009063253675056739
+demo high tail product excess 0.05404366385474619
+demo integral constant 15.502248385923897 padding vs continuum 0.00689619568397152
+reverse low tail product excess 0.0009063253675078061
+reverse high tail product excess 0.054043663854747716
+reverse integral constant 15.502248385923897 padding vs continuum 0.0068961956839711895
+contrast low tail product excess 0.010133373202268385
+contrast high tail product excess 0.14300696164946458

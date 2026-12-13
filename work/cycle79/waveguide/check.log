@@ -1,0 +1,7 @@
+N 32 factors 9 R upper 1.2325852957618623e-09 inverse upper 1.0000000000000118
+pow2 12 extra False damage False CFL 178.25625326596452 orbit setup filters dot 5.53e-08 4.41e-11 1.09e-10 1.28e-09  total 5.7969803154531e-08 accept True empirical 1.29e-10 1.27e-10 1.25e-10 
+pow2 20 extra False damage False CFL 2851.0586228769885 orbit setup filters dot 1.7e-05 9.3e-10 1.04e-10 2.04e-08  total 1.6974524987360754e-05 accept False empirical 4.69e-10 6.93e-10 1.29e-10 
+pow2 20 extra True damage False CFL 2851.0586228769885 orbit setup filters dot 7.29e-06 9.3e-10 1.04e-10 2.04e-08  total 7.312422006775747e-06 accept False empirical 4.69e-10 6.93e-10 1.29e-10 
+pow2 20 extra refine damage False CFL 2851.0586228769885 orbit setup filters dot 5.02e-09 6.55e-10 1.04e-10 2.04e-08  total 2.7405100057089953e-08 accept True empirical 1.28e-10 1.27e-10 1.25e-10 
+pow2 12 extra False damage True CFL 178.25625326596452 orbit setup filters dot 12.8 3.63e-11 1.09e-10 1.28e-09  total 12.765890206624105 accept False empirical 1.96e-05 9.56e-06 2.37e-07 
+inexact underflow rejected

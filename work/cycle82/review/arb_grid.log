@@ -1,0 +1,5 @@
+source dacd3e1024d35073710475f13d5017886598bde3b016158088a8925caedc2f43
+demo certificate 7.338741065202604e-08 grid 164737 floor rows 0 min relative slack wave 2.8610376567872464e-06 green 7.507160275844537e-06 peak slack 0.08738875048489042
+resonant certificate inf grid 164737 floor rows 225 min relative slack wave 3.814704655269452e-06 green 1.5258905610738156e-05 peak slack 2.8499206916267455e-05
+contrast certificate inf grid 164737 floor rows 208 min relative slack wave 3.814819223180166e-06 green 1.5261276493949557e-05 peak slack 0.4167787280692584
+thin certificate 0.02736198201738261 grid 164737 floor rows 0 min relative slack wave 2.980411384356785e-08 green 1000000000.0 peak slack 34568262492.615326

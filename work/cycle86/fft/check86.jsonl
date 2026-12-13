@@ -1,0 +1,17 @@
+{"N": 128, "label": "ordinary", "ratio": 0.0018127758993497856, "cached_ratio": 0.10108732382619691}
+{"N": 128, "label": "near_cancel", "ratio": 0.00031398037070442695}
+{"N": 128, "label": "large", "ratio": 0.0020784429524328607}
+{"N": 128, "label": "subnormal", "ratio": 0.0}
+{"N": 256, "label": "ordinary", "ratio": 0.001204771370102751, "cached_ratio": 0.08640865579537312}
+{"N": 256, "label": "near_cancel", "ratio": 0.0001276630797767223}
+{"N": 256, "label": "large", "ratio": 0.001186241786192811}
+{"N": 256, "label": "subnormal", "ratio": 0.0}
+{"N": 512, "label": "ordinary", "ratio": 0.0008216004145194452}
+{"N": 512, "label": "near_cancel", "ratio": 7.827017878241688e-05}
+{"N": 1024, "label": "ordinary", "ratio": 0.0005314797155566133}
+{"N": 1024, "label": "near_cancel", "ratio": 4.3643725536565806e-05}
+{"N": 2048, "label": "ordinary", "ratio": 0.00037049688010077963}
+{"N": 2048, "label": "near_cancel", "ratio": 2.6256803785440063e-05}
+{"N": 4096, "label": "ordinary", "ratio": 0.00024104157416884563}
+{"N": 4096, "label": "near_cancel", "ratio": 1.1444943674389454e-05}
+{"refusals": 8}

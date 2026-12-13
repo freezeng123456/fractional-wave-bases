@@ -1,0 +1,7 @@
+{"N": 1, "b": 1.0, "blocks": 1, "histories": 7, "max_relative": 8.765583048578706e-17, "max_charge_fraction": 0.03289723045938683}
+{"N": 7, "b": 64.0, "blocks": 7, "histories": 7, "max_relative": 1.2409744749699644e-16, "max_charge_fraction": 0.0066533954560131295}
+{"N": 17, "b": 16384.0, "blocks": 4, "histories": 7, "max_relative": 2.0098400114295595e-16, "max_charge_fraction": 0.004437017022817881}
+{"N": 256, "b": 1.0, "blocks": 4, "histories": 7, "max_relative": 1.8850787249451354e-16, "max_charge_fraction": 0.00027635546364671097}
+{"N": 383, "b": 128.0, "blocks": 3, "histories": 7, "max_relative": 8.485616222828777e-17, "max_charge_fraction": 8.31501698414724e-05}
+{"N": 512, "b": 16384.0, "blocks": 4, "histories": 7, "max_relative": 1.6268469408269019e-16, "max_charge_fraction": 0.00011924914187006619}
+{"rejected": 4}

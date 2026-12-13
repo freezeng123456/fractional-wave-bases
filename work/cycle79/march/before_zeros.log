@@ -1,0 +1,7 @@
+exact candidates 100 accepted 47 direct max bound 5.04436149714442e-10
+max accepted actual 5.30491735464648e-09 max actual/bound 0.1442450167517065 ideal certificate/bound 0.9999999998736276
+tiny refusal cache False {'total_ns': 870000, 'factor_ns': 444000, 'solve_ns': 255000, 'cert_ns': 85000, 'correction_ns': 72000, 'other_ns': 86000, 'nfactor': 4, 'nsolve': 6, 'ncheck': 2, 'ncorrection': 2, 'nfailed': 2, 'nnz_factor': 24, 'factor_bytes': 168, 'peak_bytes': 592, 'accepted': False}
+tiny refusal cache True {'total_ns': 330000, 'factor_ns': 0, 'solve_ns': 162000, 'cert_ns': 122000, 'correction_ns': 87000, 'other_ns': 46000, 'nfactor': 0, 'nsolve': 6, 'ncheck': 2, 'ncorrection': 2, 'nfailed': 2, 'nnz_factor': 0, 'factor_bytes': 504, 'peak_bytes': 828, 'accepted': False}
+timing n,N,cache 144 16 False max bound 1.5911623835259824e-11 {'setup_total_ns': 781000.0, 'total_ns': 5415500.0, 'factor_ns': 3878000.0, 'solve_ns': 745500.0, 'cert_ns': 173000.0, 'release_ns': 2000.0, 'peak_bytes': 95920.0, 'factor_bytes': 29992.0}
+timing n,N,cache 144 16 True max bound 1.5911623835259824e-11 {'setup_total_ns': 5105000.0, 'total_ns': 838000.0, 'factor_ns': 0.0, 'solve_ns': 484500.0, 'cert_ns': 145000.0, 'release_ns': 94000.0, 'peak_bytes': 535876.0, 'factor_bytes': 479872.0}
+small diagnostic cache/stream crossing 0.9647187329328236

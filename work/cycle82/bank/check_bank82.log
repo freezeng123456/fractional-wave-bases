@@ -1,0 +1,40 @@
+{"compile_wall_ns": 1774996458}
+{"cpu_ns": 23762000, "k": 198, "kernel_ns": 16231000, "method": "bank", "nodes_ns": 2144000, "seeds_ns": 5360000, "total_ns": 23740000, "wall_ns": 23771250}
+{"cpu_ns": 264322000, "k": 198, "method": "arb", "roots_ns": 48088000, "total_ns": 264282000, "transform_ns": 216168000, "wall_ns": 267120416}
+{"k": 198, "rounded_pair_max_difference": 3.851859888774472e-34}
+{"cpu_ns": 232723000, "k": 198, "method": "arb", "roots_ns": 44321000, "total_ns": 232653000, "transform_ns": 188323000, "wall_ns": 234042333}
+{"cpu_ns": 17321000, "k": 198, "kernel_ns": 13111000, "method": "bank", "nodes_ns": 1189000, "seeds_ns": 2921000, "total_ns": 17294000, "wall_ns": 17324791}
+{"cpu_ns": 19070000, "k": 198, "kernel_ns": 14827000, "method": "bank", "nodes_ns": 1609000, "seeds_ns": 2581000, "total_ns": 19033000, "wall_ns": 19073916}
+{"cpu_ns": 253563000, "k": 198, "method": "arb", "roots_ns": 56416000, "total_ns": 253513000, "transform_ns": 197074000, "wall_ns": 253632208}
+{"cpu_ns": 271954000, "k": 198, "method": "arb", "roots_ns": 63162000, "total_ns": 271902000, "transform_ns": 208725000, "wall_ns": 272527667}
+{"cpu_ns": 15460000, "k": 198, "kernel_ns": 11956000, "method": "bank", "nodes_ns": 778000, "seeds_ns": 2708000, "total_ns": 15445000, "wall_ns": 15464625}
+{"cpu_ns": 12288000, "k": 198, "kernel_ns": 9094000, "method": "bank", "nodes_ns": 821000, "seeds_ns": 2357000, "total_ns": 12276000, "wall_ns": 12292209}
+{"cpu_ns": 262703000, "k": 198, "method": "arb", "roots_ns": 44415000, "total_ns": 262644000, "transform_ns": 218216000, "wall_ns": 263627333}
+{"cpu_ns": 3063000, "k": 2, "kernel_ns": 127000, "method": "small", "nodes_ns": 126000, "seeds_ns": 2794000, "total_ns": 3048000, "wall_ns": 3067792}
+{"k": 2, "rounded_pair_max_difference": 0.0}
+{"cpu_ns": 590000, "k": 2, "kernel_ns": 62000, "method": "large", "nodes_ns": 41000, "seeds_ns": 482000, "total_ns": 586000, "wall_ns": 590916}
+{"k": 2, "rounded_pair_max_difference": 0.0}
+{"cpu_ns": 1576000, "k": 2, "kernel_ns": 114000, "method": "distinct", "nodes_ns": 113000, "seeds_ns": 1294000, "total_ns": 1523000, "wall_ns": 1581167}
+{"k": 2, "rounded_pair_max_difference": 0.0}
+{"cpu_ns": 747000, "k": 2, "kernel_ns": 59000, "method": "alternate", "nodes_ns": 45000, "seeds_ns": 635000, "total_ns": 740000, "wall_ns": 748375}
+{"k": 2, "rounded_pair_max_difference": 0.0}
+{"cpu_ns": 777000, "k": 18, "kernel_ns": 129000, "method": "small", "nodes_ns": 97000, "seeds_ns": 547000, "total_ns": 773000, "wall_ns": 777916}
+{"k": 18, "rounded_pair_max_difference": 2.407412430484045e-35}
+{"cpu_ns": 1728000, "k": 18, "kernel_ns": 199000, "method": "large", "nodes_ns": 189000, "seeds_ns": 1319000, "total_ns": 1709000, "wall_ns": 1732834}
+{"k": 18, "rounded_pair_max_difference": 1.2037062152420224e-35}
+{"cpu_ns": 2960000, "k": 18, "kernel_ns": 282000, "method": "distinct", "nodes_ns": 207000, "seeds_ns": 2457000, "total_ns": 2948000, "wall_ns": 2963750}
+{"k": 18, "rounded_pair_max_difference": 3.0814879110195774e-33}
+{"cpu_ns": 5786000, "k": 18, "kernel_ns": 1699000, "method": "alternate", "nodes_ns": 529000, "seeds_ns": 3532000, "total_ns": 5766000, "wall_ns": 5794250}
+{"k": 18, "rounded_pair_max_difference": 4.81482486096809e-35}
+{"cpu_ns": 87328000, "k": 513, "kernel_ns": 81594000, "method": "small", "nodes_ns": 2866000, "seeds_ns": 2840000, "total_ns": 87306000, "wall_ns": 87362208}
+{"cpu_ns": 104809000, "k": 513, "kernel_ns": 99988000, "method": "large", "nodes_ns": 2085000, "seeds_ns": 2539000, "total_ns": 104618000, "wall_ns": 105296250}
+{"cpu_ns": 341552000, "k": 513, "kernel_ns": 182923000, "method": "distinct", "nodes_ns": 3313000, "seeds_ns": 155272000, "total_ns": 341520000, "wall_ns": 342023375}
+{"cpu_ns": 203434000, "k": 513, "kernel_ns": 198641000, "method": "alternate", "nodes_ns": 2567000, "seeds_ns": 2188000, "total_ns": 203405000, "wall_ns": 204063792}
+{"case": "bad_scale", "rejected": "scales"}
+{"case": "empty", "rejected": "scales"}
+{"case": "nan", "rejected": "scales"}
+{"case": "large", "rejected": "scales"}
+{"case": "duplicated_root", "rejected": "site separation"}
+{"case": "reversed_roots", "rejected": "site separation"}
+{"case": "bad_proposal", "rejected": "('Q192 guard', 3)"}
+{"case": "missing_proposal", "rejected": "('Q192 guard', 6)"}

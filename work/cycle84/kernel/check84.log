@@ -1,0 +1,5 @@
+n 16 pairs 49 stats {'nfactor': 7, 'nnz_factor': 336, 'factor_bytes': 1616, 'nsolve': 196, 'ncorrect': 98, 'ncheck': 196, 'solve_calls': 98, 'factor_ns': 2789000, 'solve_ns': 2133000, 'cert_ns': 3411000, 'correction_ns': 928000, 'basis_bytes': 25344, 'total_ns': 8590000}
+source 0 ordinary max error 8.23143e-17 max radius 8.23143e-17 max ratio 0.99999996964041
+source 0 extreme max error 2.0706e-13 max radius 2.07063e-13 max ratio 0.999997503563428
+source 1 ordinary max error 8.29669e-17 max radius 8.29669e-17 max ratio 0.999999969752665
+source 1 extreme max error 2.10012e-13 max radius 2.10016e-13 max ratio 0.999997505836404

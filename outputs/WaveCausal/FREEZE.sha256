@@ -1,0 +1,12 @@
+665dfc5840c2b4c33485d5c76f3451f1243013fcf13bb0aa3b2e66570d59861e  PROTOCOL.md
+5590af8ba714d5923c58c0c91f11b4eb53d37e6f716bbafede0014d4c97694e5  bench85.py
+82bd7359cb01a56bdeda54b0812b554e78f4c969ca52028c1ab9b31feedcde2b  audit85.py
+4df2690f5450729f6175113ab27946113ee2442749a1271140df7a53a5fb592f  causal85.py
+7c04d142d3ae4ef6fb8f5f6858eca5ae7d3f3f5a991ca84c076b3cfdd872aaec  ../WavePairs/FREEZE.sha256
+dbda821d1b4c73cebc1610d56ea68244259d87dfb4968ce17b075b613bba26e1  ../../work/cycle85/prefix/PREFIX.md
+05a08fa771d8b177c9baec4f2abef953636aa631204031753cf6cb427fe3ff3e  ../../work/cycle85/prefix/prefix85.py
+308741368083ad34ec4e9ac54cc7304119199a7f8e130cc50a20b6e63e49322c  ../../work/cycle85/slabs/SLABS.md
+ca3efed878e9cca2ce501534d7e636533c617d25c8b700061837d5e61cf2ec6a  ../../work/cycle85/slabs/slabs85.py
+d0f5728ae49d8af088c6ef95f3d31b3fb1a4684a5fa2ee02017a6cb1a95faab4  ../../work/cycle85/fft/FFT.md
+18add0867ad3e52be049d5a45cc54de9f2dda6aca7fc1160776835ab6959b7f4  ../../work/cycle85/fft/fft85.c
+e6f0e3b49673a0b56a0d391e28a5c56d4ef354997fdae2c7b28159c1480a18c7  ../../work/cycle85/fft/fft85.py

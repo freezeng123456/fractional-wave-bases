@@ -1,0 +1,2 @@
+{'nfactor': 14, 'nsolve': 394, 'ncorrect': 197, 'ncheck': 394, 'nnz_factor': 229348, 'factor_ns': 7650000, 'solve_ns': 14418000, 'cert_ns': 27552000, 'correction_ns': 6835000, 'factor_bytes': 360440, 'retained_bytes': 6500688, 'peak_bytes': 7732064, 'total_ns': 52747000, 'other_ns': 3127000}
+uniform mode, max error 0.0 max bound 2.8952230557108066e-17 max pre-refinement injection 1.0953040973917502e-08 post sum 2.1593401545208083e-17

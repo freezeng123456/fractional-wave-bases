@@ -1,0 +1,11 @@
+exact chart passed 53 bits
+exact chart passed 57 bits
+exact chart passed 50 bits
+exact chart passed 64 bits
+outside chart c=(2^-710,1): global floor 2^-700 loses first prefix exactly
+exact dual/Collatz PSD inequalities 8
+N M ref projection_F^2 g2old/g2new 4 4 1/128 0.0 1.330772563959601 1.3308054154735653
+exact dual/Collatz PSD inequalities 8
+N M ref projection_F^2 g2old/g2new 4 5 1/1024 1.482159049706073 1.330772563959601 1.3308054154735653
+exact dual/Collatz PSD inequalities 8
+N M ref projection_F^2 g2old/g2new 5 3 1/128 2.0 1.75 1.75

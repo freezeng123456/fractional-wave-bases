@@ -1,0 +1,9 @@
+steps 1536 scale 65536 alpha 12/25 sites 263 bound 4.972644515640945e-07 observed maximum relative prefix error 7.945489385357494e-16
+insufficient poles refused ('insufficient ellipse separation', -0.5417094465900882, -29.704196256980605, 0, 15)
+steps 128 scale 1 alpha 1 sites 57 bound 3.039299117960489e-08 observed maximum relative prefix error 5.839256107344765e-16
+insufficient poles refused ('insufficient ellipse separation', -0.5467005286235935, -23.814178326209312, 0, 15)
+b59a93484ba5d93b9a63c49330ac2a637f5db84bf033616f31117ddc0c1a1833 wave84.py
+c8b16cee449d2a3b66880aff31c263b547cef7aae5688214835f3af77b0f9fa7 ellipse84.py
+10c0bd615a875fccf6a5838812516f861cf5c9f0257ce6864c841f59ba0bb07b time84.py
+27001370edc5a100d20ccbf30fc908933159e59243e2c6e163f1103322fbf0d1 fastsites84.c
+d0be5b2babb78e4e6a45b359ce164f0872d916975641e8d19e375838e7695195 fastsites84.py

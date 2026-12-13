@@ -1,0 +1,4 @@
+exact rational prefixes 42
+decimal prefixes 55296 max error/(epsilon*S) 748.159452 max error/bound 0.211522604
+scalar/vector, r=2/4, odd tails and maximum shape agree
+rejected invalid inputs 18

@@ -1,0 +1,5 @@
+exact similarity passed before and after rational functional calculus
+binary64 Fourier comparison, max squared defect 9.44e-16
+binary64 weighted sum defect 4e-15
+two-step exact squared gap 0.311164137777 < 13/40
+exact one-pole final-prefix squared optimum 2/5; noncausal entry -2/15

@@ -1,0 +1,6 @@
+chart checks 800 Counter({'lifted': 640, 'original': 160}) denominator bits range 0 36
+name N M width prefixes bound exact_worst ratio
+offaxis(3,-5) 32 32 64 192 8.22563e-09 1.09209e-11 0.00132766
+offaxis(-7,11) 32 32 64 192 1.12975e-08 3.15488e-11 0.00279254
+offaxis(71,83) 32 32 64 192 9.19941e-09 2.52333e-12 0.000274293
+offaxis(5,-32) 32 32 64 192 8.38259e-09 2.81721e-11 0.00336079

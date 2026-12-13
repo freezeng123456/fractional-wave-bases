@@ -1,0 +1,6 @@
+46 small rational instances, 1013 availability masks. All dense comparisons pass.
+Maximum scaled field or prefix energy identity discrepancy 9.35e-16
+Steps [1.0, 1.0, 1.0, 1.0, 1.0, 1.0] D 3/2 rows (2, 3, 4, 5, 6) mandatory intervals ((2, 2), (3, 3), (4, 4), (5, 5), (6, 6))
+Steps [1.0, 1.0, 1.0, 1.0, 1.0, 1.0] D 2 rows () mandatory intervals ()
+Steps [0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5] D 19/10 rows (4, 6) mandatory intervals ((4, 5), (6, 7))
+Steps [0.125, 0.5, 0.125, 1.0, 0.25, 2.0] D 3/2 rows (2, 4, 6) mandatory intervals ((2, 3), (4, 5), (6, 6))

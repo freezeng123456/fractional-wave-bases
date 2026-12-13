@@ -1,0 +1,20 @@
+selected radius errors / u -0.6473289486155354 0.6807791726249084
+modal prefixes 30700 max error / (u*S) 1082.3233456038536 max fraction 0.2608024937179848
+steps 1536 scale 65536 cardinal norm inflation 1 fast True failed fast trials 0 bound 5.883137919932908e-07 width 526
+physical prefixes 1536 order 23/48 max relative error 2.4077927860010786e-14
+physical prefixes 1536 order 1/1569275433846670190958947355801916604025588861116008628224 max relative error 1.7490574979440568e-15
+physical prefixes 1536 order 1 max relative error 5.09849788239945e-14
+steps 1536 scale 65536 cardinal norm inflation 64 fast False failed fast trials 5 bound 6.634702855277093e-07 width 526
+physical prefixes 1536 order 23/48 max relative error 1.017048063365644e-15
+physical prefixes 1536 order 1/1569275433846670190958947355801916604025588861116008628224 max relative error 1.0301443890307728e-15
+physical prefixes 1536 order 1 max relative error 9.992955898527334e-16
+steps 127 scale 1 cardinal norm inflation 1 fast False failed fast trials 0 bound 4.439307385342e-07 width 114
+physical prefixes 127 order 23/48 max relative error 3.4840538422500827e-16
+physical prefixes 127 order 1/1569275433846670190958947355801916604025588861116008628224 max relative error 6.671638068389552e-16
+physical prefixes 127 order 1 max relative error 2.306651190215186e-15
+oversized conservative radii refused ('no finite precision certificate', {'bound': 0.00011496031415604495, 'width': 8, 'path': 17, 'numeric': 0.00011446573807531854})
+wave84.py 3cb2eea412e054d0416ac50861dd28b037df16619d435b17b7bbc95834dba506
+time84.py 10c0bd615a875fccf6a5838812516f861cf5c9f0257ce6864c841f59ba0bb07b
+fasttime84.c ba239b159edd523764067ced0d9bb6356c725ba30a6071230b88e91a39998b30
+fasttime84.py 4e1f370a8bfe4d629984e83c18f6bdb10527b8bce3a6f0242bec4edaabec7e5e
+FASTTIME.md 9a6d0156ea7917fea823c1c729f245eb0bcf00147d6c8ec56b55b99fba89d4ba

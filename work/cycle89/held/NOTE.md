@@ -1,0 +1,9 @@
+# Three independent wave challenges
+
+Each archive stores the canonical integer CSR arrays of an unscaled matrix A0 with order len(B). The rectangular grids have 35 × 25, 37 × 27 and 39 × 27 vertices in row-major order. Each operator adds 512 times the identity to a weighted nearest-neighbor graph Laplacian. The graphs respectively contain a branching conductor, insulated inclusions and a partially severed diagonal mesh. Both edge directions vary transversely, preventing a rectangular Kronecker sum of two path operators. Positive weights attain both 1 and 190. The maximum weighted degree is at most 760, so the spectrum is contained in [512,2032].
+
+The two int64 columns of B are u and u+d. Reflection in a vertical line through the load center leaves u unchanged and reverses d on their common support. The integer dot product is exactly zero. The unimodular reduction to d and u gives independent columns with integer entries of magnitude below 2^52. Their power-of-two normalizations are exactly representable. The perturbation has Euclidean norm below 10^-14 of the first column.
+
+Each archive has one binary64 halfstep vector h of length 256 shared by three real binary64 histories C with shape (3,256,2). Case 0 uses a uniform 1/64. Case 1 shuffles fourteen repeated levels from 1/256 through 1/64. Case 2 interleaves six small and six large levels, including 2^-14 and 1/64. Neither variable schedule has a repeating step sequence. The first history varies smoothly with physical midpoint time. The signed second history has opposing coefficients with a nonzero sum of magnitude 2^-52 to 2^-50. The third starts at zero, then uses exactly opposing coefficients with a jump in magnitude from 2^-70 to 2^70. Use the archived values directly.
+
+The generator tests graph structure, source arithmetic, schedules and histories without solver imports or measurements. SHA256SUMS binds this note, the generator and all three archives.

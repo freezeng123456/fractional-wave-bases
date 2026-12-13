@@ -1,0 +1,7 @@
+partial refusal 25.87577772444156 separated history mismatch 3.6907872677753816e-16
+flat observed max vs rounded scalar reference 1.1723418978988318e-08
+flat rounded first, compensated, one and eight projection iterations 6.144676690830521e-06 5.56719776921216e-14 5.566303922836631e-14 5.566303922836631e-14
+flat basis first, compensated, one and eight projection iterations 8.478828789753128e-06 2.3583189596267288e-06 4.6167166174108995e-07 6.79434211094751e-08
+timing diagnostic {'construction_ns': 2917000, 'kernel_ns': 493000, 'assembly_ns': 2363000, 'cert_ns': 873000, 'ncheck': 2, 'nfailed': 0, 'accepted': True, 'primary_ns': 232000, 'fallback_ns': 641000, 'nretry': 1, 'primary_bound': 8.478828789753128e-06, 'nfactor': 0, 'nsolve': 0, 'ncorrect': 0, 'output_bytes': 131072, 'work_bytes': 530432, 'peak_bytes': 798188, 'total_ns': 3992000}
+masked and invalid input checks
+tiny results, finite, accepted, maximum true/bound, ideal/bound 300 188 154 0.999999741599847 0.9999999797567002

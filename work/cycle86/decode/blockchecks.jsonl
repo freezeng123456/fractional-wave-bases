@@ -1,0 +1,15 @@
+{"n": 13, "N": 33, "sigma": 1.0, "arithmetic": "Fraction", "tested": 429, "rel": 1.2434497875801753e-14, "max_ratio": 0.005895289751568752}
+{"n": 13, "N": 33, "sigma": 64.0, "arithmetic": "Fraction", "tested": 429, "rel": 1.2434497875801753e-14, "max_ratio": 0.003768085458920846}
+{"n": 13, "N": 33, "sigma": 16384.0, "arithmetic": "Fraction", "tested": 429, "rel": 1.2434497875801753e-14, "max_ratio": 0.0074219515312152875}
+{"n": 13, "N": 1536, "sigma": 1.0, "arithmetic": "Decimal", "tested": 19968, "rel": 1.2434497875801753e-14, "max_ratio": 0.017389035911919724}
+{"n": 13, "N": 1536, "sigma": 3.7, "arithmetic": "Decimal", "tested": 19968, "rel": 1.2434497875801753e-14, "max_ratio": 0.013481080218339915}
+{"n": 13, "N": 1536, "sigma": 63.99999999999999, "arithmetic": "Decimal", "tested": 19968, "rel": 1.2434497875801753e-14, "max_ratio": 0.011218813995392445}
+{"n": 13, "N": 1536, "sigma": 64.0, "arithmetic": "Decimal", "tested": 19968, "rel": 1.2434497875801753e-14, "max_ratio": 0.0030702018784321016}
+{"n": 13, "N": 1536, "sigma": 128.0, "arithmetic": "Decimal", "tested": 19968, "rel": 1.2434497875801753e-14, "max_ratio": 0.009922140702994346}
+{"n": 13, "N": 1536, "sigma": 2048.0, "arithmetic": "Decimal", "tested": 19968, "rel": 1.2434497875801753e-14, "max_ratio": 0.03754399270944635}
+{"n": 13, "N": 1536, "sigma": 16384.0, "arithmetic": "Decimal", "tested": 19968, "rel": 1.2434497875801753e-14, "max_ratio": 0.027981317846495973}
+{"n": 13, "N": 1535, "sigma": 4.0, "arithmetic": "Decimal", "tested": 19955, "rel": 1.2434497875801753e-14, "max_ratio": 0.013410450628488906}
+{"n": 13, "N": 1535, "sigma": 64.00000000000001, "arithmetic": "Decimal", "tested": 19955, "rel": 1.2434497875801753e-14, "max_ratio": 0.010857731561340787}
+{"n": 13, "N": 1535, "sigma": 11283.123, "arithmetic": "Decimal", "tested": 19955, "rel": 1.2434497875801753e-14, "max_ratio": 0.035606854895802946}
+{"n": 13, "N": 1535, "sigma": 16384.0, "arithmetic": "Decimal", "tested": 19955, "rel": 1.2434497875801753e-14, "max_ratio": 0.027981317846495973}
+{"tested": 220883, "max_ratio": 0.03754399270944635, "invariant_shapes": 6144}

@@ -1,0 +1,9 @@
+N M L sigma upper_indicator 512 3655 52.387236114390966 0.4677191751207753 5.142927106854382e-09
+max warp residual 2.1316282072803006e-14
+sampled phase count 354.7101921116049 maximizer range 0.6940000000000001 1.0
+minimum sampled contour slack 1.1792411196829207
+max cardinal row sums 0.9999998247291308 6.092884183608112
+order 0.0 max prefix errors single / naive pair / exposed difference 1.1462556768690919e-13 4.679011082548184e-06 8.948134747540432e-14
+order 0.61 max prefix errors single / naive pair / exposed difference 1.3797083241487e-13 3.930585706060341e-06 1.153111499004185e-13
+order 1.0 max prefix errors single / naive pair / exposed difference 1.689302056454981e-13 4.1433858231936605e-06 2.026766468101667e-13
+These are binary64 smoke tests, not enclosures.

@@ -1,0 +1,14 @@
+hankel80.c 527633fc7f2dd473670f9d6a77771d735c53d037d7e92a93d88f20b2eda98d11
+hankel80.py de31fee34046d70359c9567199a0552c438120fe8727ab5e46641e170f853767
+circle80.py 6c4b2f5bc4da0c65b9977a4a64c60d97d9bc72c6ccbe6455a1e6adfeb9bcf665
+monomial sentinels over all 15 lengths, max charge ratio 0.013904614470870942
+monomial L 256 K 68 err/charge 0.007932 HS 2.646 col 1 ub 2.646
+near1 L 256 K 127 err/charge 0.003927 HS 1.11e-16 col 1.11e-16 ub 2.509e-13
+mixed L 512 K 203 err/charge 0.004419 HS 0.05051 col 0.04762 ub 0.202
+short L 2048 K 563 err/charge 0.004049 HS 2 col 0.9999 ub 128
+tiny L 512 K 132 err/charge 0.006226 HS 1.241e-24 col 1.241e-24 ub 5.074e-13
+extremes L 32768 K 8444 err/charge 0.003632 HS 1.387 col 0.2452 ub 2.273e+04
+large L 32768 K 8444 err/charge 0.00282 HS 0.4713 col 0.08203 ub 7722
+conjugate L 32768 K 8444 err/charge 0.00624 HS 1.393 col 0.985 ub 1.393
+large L L 65536 K 8304 err/charge 0.00779 HS 0.1533 col 0.1533 ub 0.1533
+internal NaN rejected

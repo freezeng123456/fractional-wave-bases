@@ -1,0 +1,34 @@
+arm 0 pair n 527 k 275 setup CPU 129.5 mean query 86.0 incl assembly 78.7 bound 5.65e-07 MB 2.22 117.23
+arm 0 poly n 527 k 355 setup CPU 97.1 mean query 107.4 incl assembly 96.4 bound 5.45e-07 MB 2.86 129.47
+arm 0 real n 527 k 330 setup CPU 169.3 mean query 98.9 incl assembly 90.5 bound 5.19e-07 MB 2.66 125.23
+arm 0 multi n 527 k 263 setup CPU 800.5 mean query 87.7 incl assembly 78.1 bound 5.67e-07 MB 2.12 114.80
+0 cpu_warm pair poly [2, None] [None, None, [1, None]]
+0 cpu_warm pair real [1, None] [[1, 3], [1, 2], [1, None]]
+0 cpu_warm pair multi [1, None] [[1, 18], [1, None], [1, None]]
+0 wall_warm pair poly [7, None] [None, None, [1, None]]
+0 wall_warm pair real [1, 3434] [[1, 1], None, [1, None]]
+0 wall_warm pair multi [1, 47] [[1, 13], [1, 56], [1, None]]
+0 wall_compile pair poly [79, None] [None, None, [6, None]]
+0 wall_compile pair real [1, 110025] [[1, 27], [1, 22], [1, None]]
+0 wall_compile pair multi [1, 12] [[1, 1], [1, 7], [1, None]]
+0 cpu_design pair poly [14, None] [None, None, [6, None]]
+0 cpu_design pair real [16, None] [None, None, [8, None]]
+0 cpu_design pair multi [1, None] [[1, 33], [1, None], [1, None]]
+verified 0 {'passed': True, 'n': 16, 'unique': 16384, 'comparisons': 147456, 'direct': 4, 'maxfrac': 1.4801149569753622e-07, 'upper': {'pair': 1.8577178476050686e-14, 'poly': 8.064060262911642e-14, 'real': 6.099620037682629e-14, 'multi': 6.936360807971228e-14}}
+arm 1 pair n 1035 k 189 setup CPU 191.0 mean query 112.5 incl assembly 106.6 bound 5.85e-07 MB 2.99 138.03
+arm 1 poly n 1035 k 256 setup CPU 107.8 mean query 145.7 incl assembly 137.0 bound 5.65e-07 MB 4.05 144.91
+arm 1 real n 1035 k 213 setup CPU 197.0 mean query 120.2 incl assembly 113.6 bound 5.64e-07 MB 3.37 139.53
+arm 1 multi n 1035 k 185 setup CPU 606.3 mean query 114.9 incl assembly 108.1 bound 6.04e-07 MB 2.93 137.58
+1 cpu_warm pair poly [3, None] [[2, None], [6, None], [3, None]]
+1 cpu_warm pair real [1, None] [[1, 9], [1, 2], [2, None]]
+1 cpu_warm pair multi [1, None] [[1, None], [1, 12], [1, None]]
+1 wall_warm pair poly [3, None] [[2, None], [7, None], [3, None]]
+1 wall_warm pair real [1, None] [[1, 9], [1, 1], [1, None]]
+1 wall_warm pair multi [1, None] [[1, None], [1, 10], [1, None]]
+1 wall_compile pair poly [14, None] [[12, None], [39, None], [10, None]]
+1 wall_compile pair real [1, None] [[1, 266], [1, 66], [1, None]]
+1 wall_compile pair multi [1, None] [[1, None], [1, 5], [1, None]]
+1 cpu_design pair poly [12, None] [[13, None], [22, None], [10, None]]
+1 cpu_design pair real [35, None] [None, None, [13, None]]
+1 cpu_design pair multi [1, None] [[1, None], [1, 29], [1, None]]
+verified 1 {'passed': True, 'n': 16, 'unique': 16384, 'comparisons': 147456, 'direct': 4, 'maxfrac': 7.891770996322855e-08, 'upper': {'pair': 6.519538808129989e-15, 'poly': 1.7940401093466153e-14, 'real': 2.5581709537885416e-14, 'multi': 4.769552171989779e-14}}

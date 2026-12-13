@@ -1,0 +1,11 @@
+{"oracle_cases": 2400, "greedy_trap": "passed", "exact_units": "passed"}
+{"history": "ordinary", "slices": [[0, 128]], "upper": 8.452556511054242e-13, "measured": 2.5043951116422856e-16, "naive": 2.5043951116422856e-16}
+{"history": "tiny", "slices": [[0, 65], [65, 128]], "upper": 9.946096289910293e-13, "measured": 2.343446850129219e-16, "naive": 2.2696203290347266e+58}
+{"history": "complex", "slices": [[0, 65], [65, 128]], "upper": 9.946096289910293e-13, "measured": 2.343446850129219e-16, "naive": 1.6048639253792983e+58}
+{"history": "zero-start", "slices": [[13, 65], [65, 128]], "upper": 9.946096289910293e-13, "measured": 2.343446850129219e-16, "naive": 2.5994176993817127e+58}
+{"chart_rows": 2, "dynamic_exponent": 0, "slices": 1, "upper": 2.0734420088732065e-08}
+{"chart_rows": 2, "dynamic_exponent": 20, "slices": 3, "upper": 4.979976915722406e-07}
+{"chart_rows": 2, "dynamic_exponent": 392, "slices": 45, "upper": 3.9827577984667045e-07}
+{"chart_rows": 4, "dynamic_exponent": 0, "slices": 1, "upper": 2.073442008873207e-08}
+{"chart_rows": 4, "dynamic_exponent": 20, "slices": 3, "upper": 4.979976915722406e-07}
+{"chart_rows": 4, "dynamic_exponent": 392, "slices": 45, "upper": 3.9827577984667013e-07}
