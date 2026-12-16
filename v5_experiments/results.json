@@ -1,0 +1,37 @@
+{
+  "red_team_v5": {
+    "white_noise_48x48_T050": {
+      "rel_err": 5.6337532717091765e-14,
+      "n_substeps": 2,
+      "total_cols": 226,
+      "max_energy_drift": 6.3252344694714305e-15,
+      "time_ms": 47.54
+    },
+    "white_noise_80x80_T050": {
+      "rel_err": 8.415158070236249e-14,
+      "n_substeps": 2,
+      "total_cols": 322,
+      "max_energy_drift": 1.3427772733193179e-14,
+      "time_ms": 181.92
+    }
+  },
+  "benchmarks": [
+    {
+      "case": "smooth_48x48_alpha1.4_M20",
+      "rel_err": 1.831264507006133e-14,
+      "n_substeps": 2,
+      "total_cols": 49,
+      "time_ms": 6.26,
+      "mode_used": "poly_adaptive"
+    },
+    {
+      "case": "smooth_80x80_alpha1.4_M20",
+      "rel_err": 2.5923164878745464e-12,
+      "n_substeps": 2,
+      "total_cols": 49,
+      "time_ms": 10.67,
+      "mode_used": "poly_adaptive"
+    }
+  ],
+  "elapsed_s": 0.264
+}
